@@ -1,7 +1,7 @@
 import React from 'react'
 import { CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
-const LearnCharts = () => {
+const LearnChart = () => {
     const data = [
 { name: "HTML",student:3000,  fee: 2000 },
 { name: "JS",student:400 ,fee: 1000},
@@ -29,4 +29,4 @@ const LearnCharts = () => {
   )
 }
 
-export default LearnCharts
+export default LearnChart
